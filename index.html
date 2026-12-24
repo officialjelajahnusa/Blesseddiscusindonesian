@@ -1,0 +1,1003 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#071b3b" />
+    <meta
+      name="description"
+      content="Blessed Discus Indonesia — premium discus collection, breeding stock, wholesale supply and international export."
+    />
+    <title>Blessed Discus Indonesia | Premium Discus & International Export</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --navy: #071b3b;
+        --navy2: #0d2b58;
+        --gold: #c9a45c;
+        --cream: #f7f5ef;
+        --ink: #17243a;
+        --muted: #697487;
+        --white: #fff;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        font-family: "DM Sans", sans-serif;
+        color: var(--ink);
+        background: #fff;
+      }
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+      .wrap {
+        width: min(1160px, calc(100% - 48px));
+        margin: auto;
+      }
+      .topline {
+        background: #fff;
+        color: var(--navy);
+        font-size: 12px;
+        letter-spacing: 0.08em;
+        padding: 10px 0;
+        border-bottom: 1px solid #e9edf2;
+      }
+      .nav {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: #fff;
+        border-bottom: 1px solid #e9edf2;
+      }
+      .navin {
+        height: 82px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .brand img {
+        width: 54px;
+        height: 65px;
+        object-fit: contain;
+      }
+      .brand strong {
+        font: 800 15px Manrope;
+        color: var(--navy);
+        letter-spacing: 0.035em;
+        display: block;
+      }
+      .brand small {
+        font-size: 10px;
+        letter-spacing: 0.22em;
+        color: #68758a;
+      }
+      .links {
+        display: flex;
+        align-items: center;
+        gap: 29px;
+        font-size: 13px;
+        font-weight: 600;
+        color: #344158;
+      }
+      .links a:hover {
+        color: #a17b35;
+      }
+      .navcta,
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 13px 21px;
+        background: var(--gold);
+        color: #071b3b;
+        border-radius: 3px;
+        font-weight: 700;
+        font-size: 12px;
+        letter-spacing: 0.04em;
+        transition: 0.2s;
+      }
+      .navcta:hover,
+      .btn:hover {
+        transform: translateY(-2px);
+        background: #dfbd7b;
+      }
+      .menu {
+        display: none;
+        border: 0;
+        background: none;
+        font-size: 26px;
+        color: var(--navy);
+      }
+      .hero {
+        background: var(--navy);
+        color: #fff;
+        position: relative;
+        overflow: hidden;
+      }
+      .hero:after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          90deg,
+          rgba(4, 18, 41, 0.96) 0%,
+          rgba(4, 18, 41, 0.82) 43%,
+          rgba(4, 18, 41, 0.12) 100%
+        );
+      }
+      .heroimg {
+        position: absolute;
+        inset: 0 0 0 34%;
+        width: 66%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 44%;
+        opacity: 0.86;
+      }
+      .hero .wrap {
+        position: relative;
+        z-index: 2;
+        min-height: 620px;
+        display: flex;
+        align-items: center;
+      }
+      .herotxt {
+        max-width: 610px;
+        padding: 86px 0;
+      }
+      .eyebrow {
+        font-size: 11px;
+        letter-spacing: 0.24em;
+        text-transform: uppercase;
+        color: var(--gold);
+        font-weight: 700;
+      }
+      .hero h1 {
+        font: 800 clamp(42px, 6vw, 70px) / 1.08 Manrope;
+        margin: 22px 0 20px;
+        letter-spacing: -0.045em;
+      }
+      .hero h1 span {
+        color: #d7b978;
+      }
+      .hero p {
+        max-width: 510px;
+        color: #d5dbe5;
+        line-height: 1.8;
+        font-size: 16px;
+      }
+      .heroactions {
+        display: flex;
+        gap: 13px;
+        flex-wrap: wrap;
+        margin-top: 32px;
+      }
+      .btn.outline {
+        background: transparent;
+        color: #fff;
+        border: 1px solid rgba(255, 255, 255, 0.5);
+      }
+      .hero-note {
+        display: flex;
+        gap: 22px;
+        margin-top: 55px;
+        color: #c4ccda;
+        font-size: 11px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .hero-note span:before {
+        content: "◆";
+        color: var(--gold);
+        margin-right: 9px;
+        font-size: 9px;
+      }
+      .section {
+        padding: 100px 0;
+      }
+      .section.soft {
+        background: var(--cream);
+      }
+      .section.dark {
+        background: var(--navy);
+        color: #fff;
+      }
+      .kicker {
+        color: #a17b35;
+        text-transform: uppercase;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.22em;
+      }
+      .heading {
+        font: 800 clamp(30px, 4vw, 44px) / 1.18 Manrope;
+        letter-spacing: -0.035em;
+        color: var(--navy);
+        margin: 14px 0 18px;
+      }
+      .dark .heading {
+        color: #fff;
+      }
+      .lead {
+        color: var(--muted);
+        line-height: 1.85;
+        max-width: 650px;
+        font-size: 15px;
+      }
+      .dark .lead {
+        color: #c2ccda;
+      }
+      .aboutgrid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 70px;
+        align-items: center;
+      }
+      .photo-stack {
+        position: relative;
+        padding: 0 35px 35px 0;
+      }
+      .photo-stack img {
+        width: 100%;
+        height: 440px;
+        object-fit: cover;
+        display: block;
+      }
+      .photo-stack:after {
+        content: "";
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        width: 58%;
+        height: 62%;
+        border: 8px solid var(--gold);
+        z-index: -1;
+      }
+      .aboutcopy p {
+        font-size: 14px;
+        color: var(--muted);
+        line-height: 1.9;
+      }
+      .signature {
+        display: flex;
+        align-items: center;
+        gap: 13px;
+        margin-top: 26px;
+      }
+      .signature img {
+        width: 42px;
+        height: 52px;
+        object-fit: contain;
+      }
+      .signature b {
+        font: 800 12px Manrope;
+        color: var(--navy);
+        letter-spacing: 0.06em;
+      }
+      .signature small {
+        display: block;
+        color: #8b93a0;
+        font-size: 10px;
+        margin-top: 4px;
+      }
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        margin-top: 35px;
+        border-top: 1px solid #e4e6e8;
+        padding-top: 24px;
+        gap: 15px;
+      }
+      .stats strong {
+        font: 800 24px Manrope;
+        color: var(--navy);
+        display: block;
+      }
+      .stats span {
+        font-size: 11px;
+        color: var(--muted);
+      }
+      .services {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+        margin-top: 44px;
+      }
+      .service {
+        background: #fff;
+        border: 1px solid #e9e8e3;
+        padding: 28px 23px;
+        min-height: 220px;
+        transition: 0.25s;
+      }
+      .service:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 16px 35px #0b234012;
+        border-color: #d6bd8a;
+      }
+      .service .num {
+        font: 700 12px Manrope;
+        color: var(--gold);
+      }
+      .service h3 {
+        font: 700 17px Manrope;
+        color: var(--navy);
+        margin: 25px 0 12px;
+      }
+      .service p {
+        font-size: 12px;
+        line-height: 1.8;
+        color: var(--muted);
+        margin: 0;
+      }
+      .featuregrid {
+        display: grid;
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 60px;
+        align-items: center;
+      }
+      .featureimg {
+        width: 100%;
+        height: 450px;
+        object-fit: cover;
+      }
+      .checks {
+        display: grid;
+        gap: 16px;
+        margin-top: 27px;
+      }
+      .check {
+        display: flex;
+        gap: 13px;
+        color: #d4dbe5;
+        font-size: 13px;
+        line-height: 1.7;
+      }
+      .check i {
+        font-style: normal;
+        color: var(--gold);
+        font-size: 16px;
+      }
+      .galleryhead {
+        display: flex;
+        justify-content: space-between;
+        align-items: end;
+        gap: 30px;
+      }
+      .gallery {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        grid-auto-rows: 210px;
+        gap: 12px;
+        margin-top: 40px;
+      }
+      .gallery figure {
+        margin: 0;
+        overflow: hidden;
+        position: relative;
+        background: #e9edf1;
+      }
+      .gallery figure:first-child {
+        grid-column: span 2;
+        grid-row: span 2;
+      }
+      .gallery img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.45s;
+      }
+      .gallery figure:hover img {
+        transform: scale(1.06);
+      }
+      .gallery figcaption {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 30px 15px 13px;
+        background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+        color: #fff;
+        font-size: 11px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+      .awardgrid {
+        display: grid;
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 60px;
+        align-items: center;
+      }
+      .awardphoto {
+        width: 100%;
+        height: 390px;
+        object-fit: cover;
+      }
+      .awardtag {
+        display: inline-block;
+        background: #f0e8d7;
+        color: #8b672d;
+        padding: 8px 12px;
+        font-size: 10px;
+        letter-spacing: 0.12em;
+        font-weight: 700;
+        margin-top: 14px;
+      }
+      .export {
+        background: linear-gradient(115deg, #071b3b, #103665);
+        color: #fff;
+        padding: 78px 0;
+      }
+      .exportin {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 35px;
+      }
+      .export h2 {
+        font: 800 clamp(30px, 4vw, 42px) / 1.15 Manrope;
+        margin: 13px 0;
+      }
+      .export p {
+        color: #c8d2df;
+        line-height: 1.8;
+        font-size: 14px;
+        max-width: 620px;
+      }
+      .contactgrid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 65px;
+      }
+      .contactitems {
+        display: grid;
+        gap: 18px;
+        margin-top: 30px;
+      }
+      .contactitem {
+        display: flex;
+        gap: 14px;
+        align-items: flex-start;
+      }
+      .contactitem b {
+        font-size: 13px;
+        color: var(--navy);
+      }
+      .contactitem span {
+        display: block;
+        color: var(--muted);
+        font-size: 12px;
+        margin-top: 4px;
+      }
+      .contactpanel {
+        background: var(--cream);
+        padding: 34px;
+      }
+      .contactpanel h3 {
+        font: 700 20px Manrope;
+        color: var(--navy);
+        margin: 0 0 10px;
+      }
+      .contactpanel p {
+        font-size: 13px;
+        color: var(--muted);
+        line-height: 1.8;
+      }
+      .contactpanel .btn {
+        margin-top: 15px;
+      }
+      .footer {
+        background: #04132b;
+        color: #b9c3d2;
+        padding: 35px 0;
+      }
+      .footerin {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 20px;
+      }
+      .footerbrand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .footerbrand img {
+        width: 40px;
+        height: 48px;
+        object-fit: contain;
+        background: white;
+      }
+      .footerbrand b {
+        font: 700 12px Manrope;
+        color: #fff;
+      }
+      .footer small {
+        font-size: 10px;
+      }
+      .whatsapp {
+        position: fixed;
+        right: 22px;
+        bottom: 22px;
+        z-index: 30;
+        background: #1eaa67;
+        color: #fff;
+        border-radius: 30px;
+        padding: 14px 19px;
+        font-size: 12px;
+        font-weight: 700;
+        box-shadow: 0 8px 25px #0003;
+      }
+      .mobilepanel {
+        display: none;
+      }
+      @media (max-width: 900px) {
+        .links {
+          gap: 15px;
+        }
+        .links a {
+          font-size: 12px;
+        }
+        .navcta {
+          padding: 11px 14px;
+        }
+        .services {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .aboutgrid,
+        .featuregrid,
+        .awardgrid,
+        .contactgrid {
+          gap: 35px;
+        }
+        .gallery {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .gallery figure:first-child {
+          grid-row: span 1;
+        }
+        .gallery {
+          grid-auto-rows: 190px;
+        }
+      }
+      @media (max-width: 680px) {
+        .wrap {
+          width: min(100% - 34px, 1160px);
+        }
+        .topline .wrap {
+          justify-content: center;
+        }
+        .topline .wrap span:last-child {
+          display: none;
+        }
+        .navin {
+          height: 72px;
+        }
+        .brand img {
+          width: 44px;
+          height: 55px;
+        }
+        .brand strong {
+          font-size: 13px;
+        }
+        .links,
+        .navcta {
+          display: none;
+        }
+        .menu {
+          display: block;
+        }
+        .mobilepanel {
+          position: absolute;
+          top: 72px;
+          left: 0;
+          right: 0;
+          background: #fff;
+          padding: 14px 24px 22px;
+          border-bottom: 1px solid #e8ebef;
+          box-shadow: 0 14px 20px #071b3b12;
+        }
+        .mobilepanel.open {
+          display: grid;
+          gap: 17px;
+        }
+        .mobilepanel a {
+          font-size: 13px;
+          font-weight: 600;
+        }
+        .hero:after {
+          background: linear-gradient(90deg, rgba(4, 18, 41, 0.93), rgba(4, 18, 41, 0.63));
+        }
+        .heroimg {
+          left: 0;
+          width: 100%;
+          opacity: 0.56;
+        }
+        .hero .wrap {
+          min-height: 650px;
+        }
+        .herotxt {
+          padding: 70px 0;
+        }
+        .hero h1 {
+          font-size: 45px;
+        }
+        .hero p {
+          font-size: 14px;
+        }
+        .hero-note {
+          gap: 12px;
+          flex-wrap: wrap;
+          margin-top: 38px;
+        }
+        .section {
+          padding: 72px 0;
+        }
+        .aboutgrid,
+        .featuregrid,
+        .awardgrid,
+        .contactgrid {
+          grid-template-columns: 1fr;
+        }
+        .photo-stack {
+          padding-right: 18px;
+          padding-bottom: 20px;
+        }
+        .photo-stack img {
+          height: 330px;
+        }
+        .stats {
+          grid-template-columns: repeat(3, 1fr);
+        }
+        .stats strong {
+          font-size: 20px;
+        }
+        .services {
+          gap: 10px;
+        }
+        .service {
+          padding: 22px 16px;
+          min-height: 210px;
+        }
+        .service h3 {
+          font-size: 15px;
+        }
+        .featureimg,
+        .awardphoto {
+          height: 320px;
+        }
+        .galleryhead,
+        .exportin {
+          display: block;
+        }
+        .gallery {
+          grid-auto-rows: 150px;
+          gap: 8px;
+        }
+        .gallery figure:first-child {
+          grid-column: span 2;
+        }
+        .export .btn {
+          margin-top: 16px;
+        }
+        .contactpanel {
+          padding: 26px;
+        }
+        .footerin {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+        .whatsapp {
+          right: 14px;
+          bottom: 14px;
+          padding: 12px 15px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topline">
+      <div class="wrap">
+        <span>PREMIUM ORNAMENTAL DISCUS FISH</span
+        ><span>INDONESIA · WHOLESALE · INTERNATIONAL EXPORT</span>
+      </div>
+    </div>
+    <header class="nav">
+      <div class="wrap navin">
+        <a class="brand" href="#home"
+          ><img src="images/foto-1.png" alt="Blessed Discus Indonesia logo" /><span
+            ><strong>BLESSED DISCUS</strong><small>INDONESIA</small></span
+          ></a
+        >
+        <nav class="links">
+          <a href="#about">About</a><a href="#services">Our Business</a
+          ><a href="#facility">Facilities</a><a href="#collection">Gallery</a
+          ><a href="#contact">Contact</a>
+        </nav>
+        <a class="navcta" href="#contact">ENQUIRE NOW ↗</a
+        ><button
+          class="menu"
+          aria-label="Open navigation"
+          onclick="document.querySelector('.mobilepanel').classList.toggle('open')"
+        >
+          ☰
+        </button>
+      </div>
+      <nav class="mobilepanel">
+        <a href="#about">About</a><a href="#services">Our Business</a
+        ><a href="#facility">Facilities</a><a href="#collection">Gallery</a
+        ><a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main>
+      <section class="hero" id="home">
+        <img class="heroimg" src="images/foto-2.webp" alt="Blessed Discus aquarium facility" />
+        <div class="wrap">
+          <div class="herotxt">
+            <div class="eyebrow">A trusted name in ornamental discus</div>
+            <h1>Excellence in<br /><span>Every Discus.</span></h1>
+            <p>
+              Discover a premium selection of ornamental discus from Indonesia. We connect quality
+              fish, dedicated breeding, and reliable supply with enthusiasts and business partners
+              worldwide.
+            </p>
+            <div class="heroactions">
+              <a class="btn" href="#collection">EXPLORE OUR COLLECTION</a
+              ><a class="btn outline" href="#contact">PARTNER WITH US</a>
+            </div>
+            <div class="hero-note">
+              <span>Premium Collection</span><span>Breeding Stock</span><span>Global Supply</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="about">
+        <div class="wrap aboutgrid">
+          <div class="photo-stack">
+            <img src="images/foto-3.webp" alt="Premium red patterned discus fish" />
+          </div>
+          <div class="aboutcopy">
+            <div class="kicker">About Blessed Discus Indonesia</div>
+            <h2 class="heading">Passion for Discus.<br />Commitment to Quality.</h2>
+            <p>
+              Blessed Discus Indonesia is dedicated to the world of premium ornamental discus. From
+              carefully selected collections to breeding stock and wholesale supply, we focus on
+              bringing distinctive discus fish to customers and partners.
+            </p>
+            <p>
+              Based in Indonesia, we welcome connections with hobbyists, breeders, retailers, and
+              international importers seeking a dependable discus supplier.
+            </p>
+            <div class="signature">
+              <img src="images/foto-1.webp" alt="Blessed Discus logo" />
+              <div><b>BLESSED DISCUS INDONESIA</b><small>PREMIUM ORNAMENTAL DISCUS</small></div>
+            </div>
+            <div class="stats">
+              <div><strong>Premium</strong><span>Fish selection</span></div>
+              <div><strong>Wholesale</strong><span>Supply solutions</span></div>
+              <div><strong>Worldwide</strong><span>Export enquiries</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section soft" id="services">
+        <div class="wrap">
+          <div class="kicker">What We Do</div>
+          <h2 class="heading">A Complete Discus Supply Partner</h2>
+          <p class="lead">
+            Whether you are building a collection, developing a breeding programme, or sourcing fish
+            for your business, we are ready to discuss your requirements.
+          </p>
+          <div class="services">
+            <article class="service">
+              <div class="num">01 / COLLECTION</div>
+              <h3>Premium Discus Collection</h3>
+              <p>
+                Selected ornamental discus featuring distinctive colours, patterns, and varieties
+                for discerning enthusiasts.
+              </p>
+            </article>
+            <article class="service">
+              <div class="num">02 / BREEDING</div>
+              <h3>Breeding Stock</h3>
+              <p>
+                Breeding fish selections for breeders looking to develop and strengthen their own
+                lines.
+              </p>
+            </article>
+            <article class="service">
+              <div class="num">03 / WHOLESALE</div>
+              <h3>Wholesale Supply</h3>
+              <p>
+                Supply enquiries for retailers, resellers, breeders, and ornamental fish businesses.
+              </p>
+            </article>
+            <article class="service">
+              <div class="num">04 / EXPORT</div>
+              <h3>International Export</h3>
+              <p>
+                Export enquiries and shipment coordination for international buyers and business
+                partners.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section dark" id="facility">
+        <div class="wrap featuregrid">
+          <div>
+            <div class="kicker">Our Facilities</div>
+            <h2 class="heading">Carefully Managed.<br />Quality Focused.</h2>
+            <p class="lead">
+              Our aquarium facilities are arranged to support the care, observation, and selection
+              of our discus collection. We believe quality begins with consistent attention to the
+              fish.
+            </p>
+            <div class="checks">
+              <div class="check">
+                <i>✦</i><span>Organised aquarium systems for collection management.</span>
+              </div>
+              <div class="check">
+                <i>✦</i><span>Dedicated selection of ornamental and breeding discus.</span>
+              </div>
+              <div class="check">
+                <i>✦</i><span>Preparation support for domestic and international orders.</span>
+              </div>
+            </div>
+          </div>
+          <img
+            class="featureimg"
+            src="images/foto-4.webp"
+            alt="Rows of aquarium tanks at Blessed Discus Indonesia"
+          />
+        </div>
+      </section>
+      <section class="section" id="collection">
+        <div class="wrap">
+          <div class="galleryhead">
+            <div>
+              <div class="kicker">Inside Blessed Discus</div>
+              <h2 class="heading">Our Collection & Operations</h2>
+              <p class="lead">
+                A closer look at our discus, facilities, recognition, and shipment preparation.
+              </p>
+            </div>
+          </div>
+          <div class="gallery">
+            <figure>
+              <img src="images/foto-5.webp" alt="Close-up premium discus" />
+              <figcaption>Premium Discus</figcaption>
+            </figure>
+            <figure>
+              <img src="images/foto-6.webp" alt="Aquarium facility" />
+              <figcaption>Our Facility</figcaption>
+            </figure>
+            <figure>
+              <img src="images/foto-7.webp" alt="Red turquoise discus" />
+              <figcaption>Selected Varieties</figcaption>
+            </figure>
+            <figure>
+              <img src="images/foto-8.webp" alt="Prepared insulated shipment boxes" />
+              <figcaption>Shipment Preparation</figcaption>
+            </figure>
+            <figure>
+              <img src="images/foto-2.webp" alt="Aquarium rows" />
+              <figcaption>Fish Holding Area</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="section soft">
+        <div class="wrap awardgrid">
+          <div>
+            <div class="kicker">Achievements & Recognition</div>
+            <h2 class="heading">A Passion Recognised.</h2>
+            <p class="lead">
+              Our participation in the World International Nusatic Discus Show 2026 reflects our
+              continued involvement in the discus community and our passion for the development of
+              quality ornamental discus.
+            </p>
+            <span class="awardtag">WORLD INTERNATIONAL NUSATIC DISCUS SHOW · 2026</span>
+          </div>
+          <img
+            class="awardphoto"
+            src="images/foto-9.webp"
+            alt="Blessed Discus Indonesia awards at WINS 2026"
+          />
+        </div>
+      </section>
+      <section class="export">
+        <div class="wrap exportin">
+          <div>
+            <div class="eyebrow">For international buyers</div>
+            <h2>Bring Indonesian Discus<br />To Your Market.</h2>
+            <p>
+              Looking for a discus supplier in Indonesia? Contact our team to discuss available
+              varieties, wholesale requirements, breeding stock, and international export enquiries.
+            </p>
+          </div>
+          <a class="btn" href="#contact">START AN ENQUIRY ↗</a>
+        </div>
+      </section>
+      <section class="section" id="contact">
+        <div class="wrap contactgrid">
+          <div>
+            <div class="kicker">Get in Touch</div>
+            <h2 class="heading">Let's Discuss<br />Your Next Collection.</h2>
+            <p class="lead">
+              For collection availability, wholesale orders, breeding stock, or international export
+              enquiries, reach out to Blessed Discus Indonesia.
+            </p>
+            <div class="contactitems">
+              <div class="contactitem">
+                <span>✉</span>
+                <div><b>Email</b><span>Contact us for business enquiries</span></div>
+              </div>
+              <div class="contactitem">
+                <span>⌖</span>
+                <div><b>Location</b><span>Indonesia</span></div>
+              </div>
+              <div class="contactitem">
+                <span>◎</span>
+                <div><b>Business</b><span>Premium Discus · Wholesale · Export</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="contactpanel">
+            <h3>Business & Export Enquiries</h3>
+            <p>
+              Tell us what you are looking for and our team can discuss the next steps with you. We
+              welcome enquiries from domestic and international customers.
+            </p>
+            <a
+              class="btn"
+              href="mailto:blesseddiscus@gmail.com?subject=Blessed%20Discus%20Business%20Enquiry"
+              >EMAIL OUR TEAM ↗</a
+            >
+            <p style="font-size: 10px; margin-top: 20px">
+              Email: blesseddiscus@gmail.com<br />WhatsApp: +62 851 2195 9757
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="wrap footerin">
+        <div class="footerbrand">
+          <img src="images/foto-1.webp" alt="Blessed Discus logo" /><b>BLESSED DISCUS INDONESIA</b>
+        </div>
+        <small>© <span id="year"></span> Blessed Discus Indonesia. All rights reserved.</small
+        ><small>Premium Ornamental Discus · Indonesia</small>
+      </div>
+    </footer>
+    <a class="whatsapp" href="https://wa.me/6285121959757" target="_blank" rel="noopener"
+      >WhatsApp Us ↗</a
+    >
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+      document
+        .querySelectorAll(".mobilepanel a")
+        .forEach((a) =>
+          a.addEventListener("click", () =>
+            document.querySelector(".mobilepanel").classList.remove("open"),
+          ),
+        );
+    </script>
+  </body>
+</html>
